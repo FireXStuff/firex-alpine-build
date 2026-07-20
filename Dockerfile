@@ -1,4 +1,4 @@
-FROM python:3.9.10-alpine
+FROM python:3.10.9-alpine
 
 RUN apk add --update \
 sudo \
@@ -8,7 +8,6 @@ gcc \
 g++ \
 libc-dev \
 libffi-dev \
-libressl-dev \
 fortify-headers \
 npm \
 openssh \
